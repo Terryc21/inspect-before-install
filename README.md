@@ -75,9 +75,8 @@ Give it the repo URL and, if you have one, the exact install command you were to
 
 Audit & code-quality skills:
 
-- [radar-suite](https://github.com/Terryc21/radar-suite) — 5 audit skills that find bugs in your Swift/SwiftUI app before your users do. One install, complete audit pipeline.
-- [data-model-radar](https://github.com/Terryc21/data-model-radar) — audits the SwiftData/Core Data model layer for field completeness, serialization gaps, relationship integrity, and migration safety.
-- [capstone-radar](https://github.com/Terryc21/capstone-radar) — unified A–F grading and ship/no-ship decisions for the radar family.
+- [time-bomb](https://github.com/Terryc21/time-bomb): finds Swift code that passes every test and crashes weeks later on aged data.
+- [ui-enhancer](https://github.com/Terryc21/ui-enhancer): a screen-by-screen SwiftUI review, from a screenshot and the code behind it.
 - [workflow-audit](https://github.com/Terryc21/workflow-audit) — Xcode SwiftUI workflow auditing.
 - [bug-echo](https://github.com/Terryc21/bug-echo) — after you fix a bug, finds and rates other instances of the same pattern, then proposes fixes on approval.
 - [bug-prospector](https://github.com/Terryc21/bug-prospector) — mines for hidden bugs that pattern-based auditors miss: logic errors, broken assumptions, state-machine gaps.
